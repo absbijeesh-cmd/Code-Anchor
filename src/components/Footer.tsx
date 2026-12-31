@@ -54,9 +54,12 @@ export default function Footer() {
                 href="https://wa.me/15551234567"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#25D366]/20 text-[#25D366] hover:bg-[#25D366]/30 border border-[#25D366]/40 transition-colors"
+                className="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#25D366]/20 text-[#25D366] hover:bg-[#25D366]/30 border border-[#25D366]/40 transition-colors"
               >
-                <MessageCircle className="w-4 h-4" />
+                <span className="relative flex h-4 w-4 items-center justify-center">
+                  <span className="absolute inline-flex h-full w-full rounded-full bg-[#25D366]/60 animate-wa-wave" />
+                  <MessageCircle className="relative w-4 h-4" />
+                </span>
                 <span>WhatsApp Live Desk</span>
               </a>
 

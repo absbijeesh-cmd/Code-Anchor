@@ -10,11 +10,11 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    color-scheme: light;
+    color-scheme: dark;
   }
-  
+
   body {
-    @apply bg-slate-50 text-slate-900 antialiased selection:bg-secondary/30 selection:text-primary-900;
+    @apply bg-brand-navy text-slate-100 antialiased selection:bg-secondary/30 selection:text-white;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 }
@@ -26,7 +26,7 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1f5f9;
+  background: #0e1a2b;
 }
 
 ::-webkit-scrollbar-thumb {
@@ -35,7 +35,7 @@
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #465e87;
+  background: #9ecee1;
 }
 
 /* Glassmorphism helpers */
@@ -67,4 +67,42 @@
 
 .glow-secondary {
   box-shadow: 0 0 35px -5px rgba(158, 206, 225, 0.5);
+}
+
+/* WhatsApp layered wave ripple animation */
+@keyframes waWave {
+  0% {
+    transform: scale(1);
+    opacity: 0.65;
+  }
+  70% {
+    transform: scale(1.95);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.95);
+    opacity: 0;
+  }
+}
+
+.animate-wa-wave {
+  animation: waWave 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-wa-wave-delay-1 {
+  animation: waWave 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  animation-delay: 0.8s;
+}
+
+.animate-wa-wave-delay-2 {
+  animation: waWave 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  animation-delay: 1.6s;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
